@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/relam-numeric",
+    "crates/relam-entropy",
+    "crates/relam-transfer",
+    "crates/relam-capacity",
+    "crates/relam-ks",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+license = "MIT"
+repository = "https://github.com/SuperInstance/relam-rs"
+authors = ["SuperInstance"]

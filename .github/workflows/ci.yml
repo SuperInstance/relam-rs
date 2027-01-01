@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  RUSTFLAGS: -D warnings
+
+jobs:
+  fmt:
+    name: fmt
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: cargo fmt --check
+        run: cargo fmt --all --check
+
+  clippy:
+    name: clippy
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: cargo clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+
+  test:
+    name: tests
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: cargo test
+        run: cargo test --workspace --locked
+
+  msrv:
+    name: msrv (rust 1.74)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: install the minimum supported toolchain
+        run: rustup toolchain install 1.74 --profile minimal
+      - name: cargo test on the MSRV
+        run: cargo +1.74 test --workspace --locked
+
+  parity:
+    name: parity against the Python fixtures
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: run the Rust against the committed Python fixtures
+        run: cargo test --workspace --locked --release
+      - name: run the headline reproduction (slow, chaotic)
+        run: cargo test --workspace --locked --release -- --ignored

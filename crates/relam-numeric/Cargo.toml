@@ -1,0 +1,15 @@
+[package]
+name = "relam-numeric"
+description = "The NumPy-parity numeric core behind the relam-rs port: pairwise reductions, binning primitives, and a bit-exact PCG64/ziggurat stream."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+documentation = "https://docs.rs/relam-numeric"
+readme = "README.md"
+keywords = ["numpy", "parity", "mathematics", "simulation", "statistics"]
+categories = ["mathematics", "science"]
+
+[dependencies]

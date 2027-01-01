@@ -1,0 +1,17 @@
+[package]
+name = "relam-transfer"
+description = "Bidirectional transfer entropy over ordinal (Bandt-Pompe) symbols with circular-shift surrogate nulls: the arrow-of-time layer of the relam-rs port."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+documentation = "https://docs.rs/relam-transfer"
+readme = "README.md"
+keywords = ["transfer-entropy", "ordinal-patterns", "timeseries", "science", "statistics"]
+categories = ["mathematics", "science"]
+
+[dependencies]
+relam-entropy = { path = "../relam-entropy", version = "0.1.0" }
+relam-numeric = { path = "../relam-numeric", version = "0.1.0" }
