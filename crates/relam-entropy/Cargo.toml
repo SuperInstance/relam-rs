@@ -13,4 +13,4 @@ keywords = ["entropy", "intermittency", "statistics", "timeseries", "science"]
 categories = ["mathematics", "science"]
 
 [dependencies]
-relam-numeric = { path = "../relam-numeric", version = "0.1.0" }
+relam-numeric = { path = "../relam-numeric", version = "0.1.1" }

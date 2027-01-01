@@ -13,5 +13,5 @@ keywords = ["transfer-entropy", "ordinal-patterns", "timeseries", "science", "st
 categories = ["mathematics", "science"]
 
 [dependencies]
-relam-entropy = { path = "../relam-entropy", version = "0.1.0" }
-relam-numeric = { path = "../relam-numeric", version = "0.1.0" }
+relam-entropy = { path = "../relam-entropy", version = "0.1.1" }
+relam-numeric = { path = "../relam-numeric", version = "0.1.1" }

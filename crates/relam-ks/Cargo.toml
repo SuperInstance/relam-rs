@@ -13,8 +13,8 @@ keywords = ["kuramoto-sivashinsky", "etdrk4", "chaos", "fft", "simulation"]
 categories = ["science", "simulation", "mathematics"]
 
 [dependencies]
-relam-numeric = { path = "../relam-numeric", version = "0.1.0" }
+relam-numeric = { path = "../relam-numeric", version = "0.1.1" }
 
 [dev-dependencies]
-relam-capacity = { path = "../relam-capacity", version = "0.1.0" }
-relam-transfer = { path = "../relam-transfer", version = "0.1.0" }
+relam-capacity = { path = "../relam-capacity", version = "0.1.1" }
+relam-transfer = { path = "../relam-transfer", version = "0.1.1" }
