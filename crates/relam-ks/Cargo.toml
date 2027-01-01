@@ -1,0 +1,20 @@
+[package]
+name = "relam-ks"
+description = "The 1D Kuramoto-Sivashinsky integrator (dealiased ETDRK4) and a coupled map lattice, with a zero-dependency complex FFT."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+documentation = "https://docs.rs/relam-ks"
+readme = "README.md"
+keywords = ["kuramoto-sivashinsky", "etdrk4", "chaos", "fft", "simulation"]
+categories = ["science", "simulation", "mathematics"]
+
+[dependencies]
+relam-numeric = { path = "../relam-numeric", version = "0.1.0" }
+
+[dev-dependencies]
+relam-capacity = { path = "../relam-capacity", version = "0.1.0" }
+relam-transfer = { path = "../relam-transfer", version = "0.1.0" }

@@ -1,0 +1,16 @@
+[package]
+name = "relam-entropy"
+description = "Plug-in Shannon, Renyi and Tsallis entropy over fixed-width robust bins: the estimator layer of the relam-rs port."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+documentation = "https://docs.rs/relam-entropy"
+readme = "README.md"
+keywords = ["entropy", "intermittency", "statistics", "timeseries", "science"]
+categories = ["mathematics", "science"]
+
+[dependencies]
+relam-numeric = { path = "../relam-numeric", version = "0.1.0" }

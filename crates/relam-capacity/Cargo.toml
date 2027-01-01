@@ -1,0 +1,16 @@
+[package]
+name = "relam-capacity"
+description = "Discrete channel capacity of the empirical channel, by the Arimoto-Blahut iteration: the capacity layer of the relam-rs port."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+documentation = "https://docs.rs/relam-capacity"
+readme = "README.md"
+keywords = ["channel-capacity", "information-theory", "blahut", "statistics", "science"]
+categories = ["mathematics", "science"]
+
+[dependencies]
+relam-numeric = { path = "../relam-numeric", version = "0.1.0" }
