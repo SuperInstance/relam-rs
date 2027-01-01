@@ -4,21 +4,21 @@ version = 3
 
 [[package]]
 name = "relam-capacity"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "relam-numeric",
 ]
 
 [[package]]
 name = "relam-entropy"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "relam-numeric",
 ]
 
 [[package]]
 name = "relam-ks"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "relam-capacity",
  "relam-numeric",
@@ -27,11 +27,11 @@ dependencies = [
 
 [[package]]
 name = "relam-numeric"
-version = "0.1.0"
+version = "0.1.1"
 
 [[package]]
 name = "relam-transfer"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "relam-entropy",
  "relam-numeric",
